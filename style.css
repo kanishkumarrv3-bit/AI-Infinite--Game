@@ -1,0 +1,27 @@
+
+body{
+background:#121212;
+color:white;
+text-align:center;
+font-family:Arial;
+}
+
+canvas{
+background:#1e1e1e;
+border:3px solid white;
+margin-top:20px;
+}
+
+.ui{
+margin-top:15px;
+font-size:20px;
+}
+
+button{
+padding:10px 20px;
+font-size:18px;
+background:#00c853;
+border:none;
+color:white;
+cursor:pointer;
+}
